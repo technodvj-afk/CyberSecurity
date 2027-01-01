@@ -1,0 +1,7 @@
+# Saved copies of third-party sites, reference only
+ref/
+
+.env
+.env.*
+node_modules/
+.DS_Store
